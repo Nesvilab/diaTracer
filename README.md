@@ -12,16 +12,16 @@ diaTracer applies a 3D feature detection algorithm to detect signals from all po
 
 ## System requirements
 1. Java 11+
-2. 'ext' folder from the latest [MSFragger](https://msfragger-upgrader.nesvilab.org/upgrader/).
+2. 'ext' folder from the latest [MSFragger](https://fragpipe.info/msfragger/).
 3. The latest [FragPipe](https://github.com/Nesvilab/FragPipe/releases/latest) (optional).
 
 ## License
-diaTracer is available freely for __academic research__, __non-commercial__ or __educational__ purposes under [academic license](https://msfragger-upgrader.nesvilab.org/diatracer/LICENSE-ACADEMIC.pdf).
+diaTracer is available freely for __academic research__, __non-commercial__ or __educational__ purposes under [academic license](https://fragpipe.info/diatracer/LICENSE-ACADEMIC.pdf).
 
 Other uses require a __commercial__ license that can be obtained by visiting [Fragmatics](https://www.fragmatics.com) or emailing at info@fragmatics.com.
 
 ## Download
-Academic users can download diaTracer [here](https://msfragger-upgrader.nesvilab.org/diatracer/). Comercial users must contact Fragmatics to obtain the executable of the program. 
+Academic users can download diaTracer [here](https://fragpipe.info/diatracer/). Comercial users must contact Fragmatics to obtain the executable of the program. 
 
 ## Release note
 The up-to-date release note can be found in [CHANGELOG.md](CHANGELOG.md).
