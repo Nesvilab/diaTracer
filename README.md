@@ -29,7 +29,7 @@ The up-to-date release note can be found in [CHANGELOG.md](CHANGELOG.md).
 
 ## How to run diaTracer
 ### In FragPipe
-1. Download [FragPipe](http://fragpipe.nesvilab.org/) from [here](https://github.com/Nesvilab/FragPipe/releases/latest).
+1. Download [FragPipe](https://fragpipe.nesvilab.org/) from [here](https://github.com/Nesvilab/FragPipe/releases/latest).
 2. Follow the tutorial.
 
 ### Standalone usage in command line interface
@@ -59,7 +59,7 @@ options:
 ```
 
 ### Test data
-Here is one [.d](https://drive.google.com/file/d/1li-pBT006Vnx6yShax9PsMF2Le_oKMSR/view?usp=drive_link) file from the [Florian Meier et al.](https://www.nature.com/articles/s41592-020-00998-0). Please download and unzip it.
+The example below runs on one .d file from [Florian Meier et al.](https://www.nature.com/articles/s41592-020-00998-0).
 
 ```shell
 java -jar diaTracer-1.1.4.jar --dFilePath ./20200505_Evosep_100SPD_SG06-16_MLHeLa_100ng_py8_S2-C1_1_2731.d --workDir ./ --writeInter 0 --deltaApexIM 0.01 --deltaApexRT 3 --ms1MS2Corr 0.3 --massDefectFilter 0 --massDefectOffset 0.1 --RFMax 500 --threadNum 12
