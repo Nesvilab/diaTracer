@@ -1,4 +1,10 @@
 # Changelog
+
+## 3.1.5 - 2026-12-15
+- Rewrite diaTracer in Rust as a native executable for Windows and Linux (glibc 2.28 or newer on Linux), ~5 times faster than the Java version
+- Improve precursor charge state determination, especially for singly charged precursors such as HLA class I peptides
+
+
 ## 2.2.1 - 2025-12-24
 - Require Java 11+
 - Support Synchro-PASEF and Slice-PASEF formats
